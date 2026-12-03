@@ -55,7 +55,7 @@ export class BitcoinQuantumShieldClient {
   }
 
   /**
-   * Sign Bitcoin transaction with quantum-safe signature
+   * Sign Bitcoin transaction with post-quantum (hybrid, pre-audit) signature
    */
   async signTransaction(transaction: BitcoinTransaction): Promise<ProtectedTransaction> {
     try {
@@ -111,7 +111,7 @@ export class BitcoinQuantumShieldClient {
   }
 
   /**
-   * Generate quantum-safe Bitcoin address
+   * Generate post-quantum (hybrid, pre-audit) Bitcoin address
    */
   async generateAddress(): Promise<QuantumSafeAddress> {
     try {
@@ -160,7 +160,7 @@ export class BitcoinQuantumShieldClient {
   }
 
   /**
-   * Verify quantum-safe Bitcoin transaction
+   * Verify post-quantum (hybrid, pre-audit) Bitcoin transaction
    */
   async verifyTransaction(protectedTx: ProtectedTransaction): Promise<boolean> {
     try {
@@ -191,7 +191,7 @@ export class BitcoinQuantumShieldClient {
   }
 
   /**
-   * Get Bitcoin balance with quantum-safe verification
+   * Get Bitcoin balance with post-quantum (hybrid, pre-audit) verification
    */
   async getBalance(address: string): Promise<number> {
     try {
@@ -229,7 +229,7 @@ export class BitcoinQuantumShieldClient {
   }
 
   /**
-   * Create quantum-safe multi-signature wallet
+   * Create post-quantum (hybrid, pre-audit) multi-signature wallet
    */
   async createMultiSig(config: MultiSigConfig): Promise<{
     address: string;

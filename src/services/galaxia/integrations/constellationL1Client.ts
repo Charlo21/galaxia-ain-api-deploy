@@ -82,7 +82,7 @@ export class ConstellationL1Client {
         Object.assign(headers, quantumHeaders);
       }
 
-      // Prepare transaction with quantum-safe signing if needed
+      // Prepare transaction with post-quantum (hybrid, pre-audit) signing if needed
       const txPayload = {
         ...transaction,
         network: this.network,
