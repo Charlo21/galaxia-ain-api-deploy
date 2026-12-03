@@ -370,7 +370,7 @@ export class QuantumSecurityService {
   }
 
   /**
-   * Verify a quantum-secure attestation
+   * Verify a post-quantum (hybrid, pre-audit) attestation
    */
   async verifyAttestation(attestation: string, data?: unknown): Promise<boolean> {
     try {

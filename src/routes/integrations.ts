@@ -166,7 +166,7 @@ router.get('/constellation/transaction/:txHash', authenticateApiKey, async (req:
 
 /**
  * GET /v1/integrations/bitcoin/balance/:address
- * Get Bitcoin balance with quantum-safe verification
+ * Get Bitcoin balance with post-quantum (hybrid, pre-audit) verification
  */
 router.get('/bitcoin/balance/:address', authenticateApiKey, async (req: AuthenticatedRequest, res: Response) => {
   try {
